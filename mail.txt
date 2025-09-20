@@ -1,0 +1,15 @@
+CẢNH BÁO MẬT KHẨU HẾT HẠN
+
+Dear Anh / Chị, 
+Mật khẩu tài khoản email của Anh / Chị sẽ hết hạn trong 2 ngày Anh/ Chị phải đổi mật khẩu trước khi tài khoản bị khóa. Để thay đổi mật khẩu hãy làm theo hướng dẫn file đính kèm.
+Quy định về mật khẩu: 
++ Mật khẩu phải chứa ít nhất 10 ký tự.
++ Không được sử dụng mật khẩu cũ (mật khẩu đã dùng 4 lần gần nhất) khi thực hiện việc đổi mật khẩu.
+Hướng dẫn tạo mật khẩu có độ an toàn cao:
++ Mật khẩu gồm các ký tự chữ cái viết hoa và viết thường (Ví dụ: a-z, A-Z).
++ Có những chữ số và ký tự đặc biệt đan xen với các chữ cái (Ví dụ: 0-9, @#$@!%^*()~>\"?/\":).
++ Không phải là một từ nào trong từ điển, tiếng lóng, tiếng địa phương, biệt ngữ.
++ Không sử dụng tên tài khoản để đặt cho mật khẩu.
+Lưu ý khi đổi mật khẩu mới Anh/Chị cần logout ra khỏi máy tính, clear cache password cũ, cập nhật mật khẩu mới trên các thiết bị để tránh bị lock sau khi đổi mật khẩu.
+Chân thành cảm ơn,
+Phòng Hạ Tầng Công Nghệ - Khối Công Nghệ Thông Tin
